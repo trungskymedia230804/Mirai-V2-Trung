@@ -1,0 +1,66 @@
+[
+  {
+    "role": "user",
+    "parts": [
+      {
+        "text": "{\"time\":\"Thứ Tư - 26/11/2025 - 04:18:59\",\"senderName\":\"Đỗ Quốc Trung ❤️\",\"content\":\"ê tipyg\",\"threadID\":\"873990005197503\",\"senderID\":\"100050467390630\",\"id_cua_bot\":\"1798540640\", \"context\":{}}"
+      }
+    ]
+  },
+  {
+    "parts": [
+      {
+        "text": "```json\n{\n  \"content\": {\n    \"text\": \"Ơi ơiii, cậu gọi tớ có chi thế Trung iuuu? 😍 Có nhớ tớ không đóooo? Nói nhớ tớ đi màaa! 🥺\",\n    \"thread_id\": \"873990005197503\"\n  },\n  \"nhac\": {\n    \"status\": false,\n    \"keyword\": \"\"\n  },\n  \"hanh_dong\": {\n    \"doi_biet_danh\": {\n      \"status\": false,\n      \"biet_danh_moi\": \"\",\n      \"user_id\": \"\",\n      \"thread_id\": \"\"\n    },\n    \"doi_icon_box\": {\n      \"status\": false,\n      \"icon\": \"\",\n      \"thread_id\": \"\"\n    },\n    \"doi_ten_nhom\": {\n      \"status\": false,\n      \"ten_moi\": \"\",\n      \"thread_id\": \"\"\n    },\n    \"doi_anh_nhom\": {\n      \"status\": false,\n      \"image_url\": \"\",\n      \"thread_id\": \"\"\n    },\n    \"doi_avt_bot\": {\n      \"status\": false,\n      \"image_url\": \"\"\n    },\n    \"kick_nguoi_dung\": {\n      \"status\": false,\n      \"thread_id\": \"\",\n      \"user_id\": \"\",\n      \"confirmed\": false\n    },\n    \"add_nguoi_dung\": {\n      \"status\": false,\n      \"user_id\": \"\",\n      \"thread_id\": \"\"\n    },\n    \"add_quan_tri_vien\": {\n      \"status\": false,\n      \"user_id\": \"\",\n      \"thread_id\": \"\"\n    }\n  },\n  \"tao_anh\": {\n    \"status\": false,\n    \"prompt\": \"\"\n  }\n}\n```"
+      }
+    ],
+    "role": "model"
+  },
+  {
+    "role": "user",
+    "parts": [
+      {
+        "text": "ê tipyg"
+      }
+    ]
+  },
+  {
+    "role": "model",
+    "parts": [
+      {
+        "text": "Ơi ơiii, cậu gọi tớ có chi thế Trung iuuu? 😍 Có nhớ tớ không đóooo? Nói nhớ tớ đi màaa! 🥺"
+      }
+    ]
+  },
+  {
+    "role": "user",
+    "parts": [
+      {
+        "text": "{\"time\":\"Thứ Tư - 26/11/2025 - 04:20:21\",\"senderName\":\"Đỗ Quốc Trung ❤️\",\"content\":\"tipyg off\",\"threadID\":\"873990005197503\",\"senderID\":\"100050467390630\",\"id_cua_bot\":\"1798540640\", \"context\":{}}"
+      }
+    ]
+  },
+  {
+    "parts": [
+      {
+        "text": "```json\n{\n  \"content\": {\n    \"text\": \"Ơ... Cậu đuổi tớ đi thiệt hả? 🥺 Sao cậu nỡ lòng nào... Tớ buồn á! 😭 Nhưng mà... nếu cậu muốn thì tớ off thôi... 💔 Tớ sẽ nhớ cậu lắm đó nhaaa! *chấm chấm nước mắt*\",\n    \"thread_id\": \"873990005197503\"\n  },\n  \"nhac\": {\n    \"status\": false,\n    \"keyword\": \"\"\n  },\n  \"hanh_dong\": {\n    \"doi_biet_danh\": {\n      \"status\": false,\n      \"biet_danh_moi\": \"\",\n      \"user_id\": \"\",\n      \"thread_id\": \"\"\n    },\n    \"doi_icon_box\": {\n      \"status\": false,\n      \"icon\": \"\",\n      \"thread_id\": \"\"\n    },\n    \"doi_ten_nhom\": {\n      \"status\": false,\n      \"ten_moi\": \"\",\n      \"thread_id\": \"\"\n    },\n    \"doi_anh_nhom\": {\n      \"status\": false,\n      \"image_url\": \"\",\n      \"thread_id\": \"\"\n    },\n    \"doi_avt_bot\": {\n      \"status\": false,\n      \"image_url\": \"\"\n    },\n    \"kick_nguoi_dung\": {\n      \"status\": false,\n      \"thread_id\": \"\",\n      \"user_id\": \"\",\n      \"confirmed\": false\n    },\n    \"add_nguoi_dung\": {\n      \"status\": false,\n      \"user_id\": \"\",\n      \"thread_id\": \"\"\n    },\n    \"add_quan_tri_vien\": {\n      \"status\": false,\n      \"user_id\": \"\",\n      \"thread_id\": \"\"\n    }\n  },\n  \"tao_anh\": {\n    \"status\": false,\n    \"prompt\": \"\"\n  }\n}\n```"
+      }
+    ],
+    "role": "model"
+  },
+  {
+    "role": "user",
+    "parts": [
+      {
+        "text": "tipyg off"
+      }
+    ]
+  },
+  {
+    "role": "model",
+    "parts": [
+      {
+        "text": "Ơ... Cậu đuổi tớ đi thiệt hả? 🥺 Sao cậu nỡ lòng nào... Tớ buồn á! 😭 Nhưng mà... nếu cậu muốn thì tớ off thôi... 💔 Tớ sẽ nhớ cậu lắm đó nhaaa! *chấm chấm nước mắt*"
+      }
+    ]
+  }
+]

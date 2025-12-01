@@ -1,0 +1,28 @@
+# Mirai V2 ignore
+node_modules/
+modules/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+temp/
+cache/
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env & config
+.env
+*.sqlite
+*.db
+config.json
+FastConfigFca.json
+cookie.txt
+
+# Bot data
+database/
+data/
+bot/

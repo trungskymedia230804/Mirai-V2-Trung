@@ -1,0 +1,17 @@
+{
+  "lastActions": [
+    {
+      "action": "generate_image",
+      "details": {
+        "prompt": "Vẽ 1 con mèo"
+      },
+      "timestamp": 1764253049673
+    }
+  ],
+  "lastUser": "100050467390630",
+  "context": {
+    "generate_image": {
+      "prompt": "Vẽ 1 con mèo"
+    }
+  }
+}
